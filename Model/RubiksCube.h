@@ -1,5 +1,5 @@
 //
-// Created by Shubham Patil on 17/12/21.
+// Created by Pradeep Singh on 08-08-2025
 //
 
 #ifndef RUBIKS_CUBE_SOLVER_RUBIKSCUBE_H
