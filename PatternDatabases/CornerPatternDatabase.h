@@ -1,6 +1,5 @@
 //
-// Created by Lakshya Mittal on 17-02-2022.
-//
+// Created by Pradeep Singh  on 01/08/25.
 
 #ifndef RUBIKS_CUBE_SOLVER_CORNERPATTERNDATABASE_H
 #define RUBIKS_CUBE_SOLVER_CORNERPATTERNDATABASE_H
